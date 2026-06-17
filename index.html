@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GST Calculator</title>
+</head>
+<body>
+<h2>GST Calculator</h2>
+
+<input type="number" id="amount" placeholder="Enter Amount">
+<button onclick="calculateGST()">Calculate GST</button>
+
+<p id="result"></p>
+
+<script>
+function calculateGST() {
+  let amount = document.getElementById("amount").value;
+  let gst = amount * 18 / 100;
+  let total = Number(amount) + gst;
+  document.getElementById("result").innerHTML =
+  "GST: ₹" + gst + "<br>Total: ₹" + total;
+}
+</script>
+
+</body>
+</html>
